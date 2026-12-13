@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgCup" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="100%" stop-color="#ffe4e6" />
+    </linearGradient>
+    <radialGradient id="cupGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fff1f2" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#fecdd3" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.15"/>
+    </radialGradient>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a3412" />
+      <stop offset="35%" stop-color="#c2410c" />
+      <stop offset="70%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#9a3412" />
+    </linearGradient>
+    <filter id="shadowCup" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#881337" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgCup)" />
+  <circle cx="300" cy="225" r="180" fill="url(#cupGlow)" />
+
+  <!-- Multiple Cups (Left, Right, Center Stacked) -->
+  <g transform="translate(-100, 30)">
+    <ellipse cx="220" cy="370" rx="60" ry="12" fill="#881337" opacity="0.2" filter="url(#shadowCup)"/>
+    <path d="M 170 250 L 190 360 C 192 370 248 370 250 360 L 270 250 Z" fill="url(#cupGrad)" filter="url(#shadowCup)"/>
+    <ellipse cx="220" cy="250" rx="50" ry="12" fill="#c2410c" stroke="#7c2d12" stroke-width="2"/>
+    <ellipse cx="220" cy="250" rx="44" ry="9" fill="#fef3c7"/>
+  </g>
+
+  <g transform="translate(100, 30)">
+    <ellipse cx="380" cy="370" rx="60" ry="12" fill="#881337" opacity="0.2" filter="url(#shadowCup)"/>
+    <path d="M 330 250 L 350 360 C 352 370 408 370 410 360 L 430 250 Z" fill="url(#cupGrad)" filter="url(#shadowCup)"/>
+    <ellipse cx="380" cy="250" rx="50" ry="12" fill="#c2410c" stroke="#7c2d12" stroke-width="2"/>
+    <ellipse cx="380" cy="250" rx="44" ry="9" fill="#fef3c7"/>
+  </g>
+
+  <!-- Center Main Cup -->
+  <g transform="translate(0, 0)">
+    <ellipse cx="300" cy="390" rx="75" ry="15" fill="#881337" opacity="0.25" filter="url(#shadowCup)"/>
+    <path d="M 235 240 C 230 320 225 370 260 380 C 285 390 315 390 340 380 C 375 370 370 320 365 240 Z" fill="url(#cupGrad)" filter="url(#shadowCup)"/>
+    <ellipse cx="300" cy="240" rx="65" ry="15" fill="#ea580c" stroke="#7c2d12" stroke-width="2.5"/>
+    <ellipse cx="300" cy="238" rx="58" ry="11" fill="#fffbeb"/>
+    <ellipse cx="300" cy="238" rx="50" ry="8" fill="#fde047" opacity="0.4"/>
+    <ellipse cx="300" cy="236" rx="30" ry="5" fill="#ffffff" opacity="0.7"/>
+  </g>
+
+  <!-- Label Badge -->
+  <g transform="translate(300, 410)">
+    <rect x="-115" y="-18" width="230" height="32" rx="16" fill="#9f1239" opacity="0.95" />
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#ffe4e6" text-anchor="middle">দই ঘর • Party Pack Cup Doi</text>
+  </g>
+</svg>

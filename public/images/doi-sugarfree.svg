@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgSugar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff" />
+      <stop offset="100%" stop-color="#cffafe" />
+    </linearGradient>
+    <radialGradient id="sugarGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#ecfeff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#a5f3fc" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.15"/>
+    </radialGradient>
+    <linearGradient id="potSugar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e7490" />
+      <stop offset="35%" stop-color="#0891b2" />
+      <stop offset="70%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#155e75" />
+    </linearGradient>
+    <linearGradient id="surfaceSugar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#f0fdf4" />
+      <stop offset="100%" stop-color="#bbf7d0" />
+    </linearGradient>
+    <filter id="shadowSugar" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#164e63" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgSugar)" />
+  <circle cx="300" cy="225" r="180" fill="url(#sugarGlow)" />
+
+  <!-- Shadow -->
+  <ellipse cx="300" cy="385" rx="140" ry="22" fill="#164e63" opacity="0.2" filter="url(#shadowSugar)" />
+
+  <g transform="translate(0, 15)">
+    <!-- Pot Body -->
+    <path d="M 175 190 C 165 250 165 315 200 350 C 240 385 360 385 400 350 C 435 315 435 250 425 190 Z" fill="url(#potSugar)" filter="url(#shadowSugar)" />
+
+    <!-- Healthy Green Leaf Motif on Pot -->
+    <path d="M 285 280 C 270 260 290 240 310 250 C 330 260 320 290 300 295 Z" fill="#22c55e" opacity="0.8"/>
+    <path d="M 315 285 C 330 265 350 285 340 300 C 330 315 305 305 315 285 Z" fill="#16a34a" opacity="0.8"/>
+
+    <!-- Pot Rim -->
+    <ellipse cx="300" cy="190" rx="125" ry="26" fill="#0e7490" stroke="#164e63" stroke-width="3" />
+    <ellipse cx="300" cy="188" rx="114" ry="21" fill="#082f49" />
+
+    <!-- Surface -->
+    <ellipse cx="300" cy="190" rx="110" ry="18" fill="url(#surfaceSugar)" />
+
+    <!-- Highlights -->
+    <ellipse cx="300" cy="184" rx="70" ry="9" fill="#ffffff" opacity="0.7" />
+    <circle cx="230" cy="186" r="6" fill="#ffffff" opacity="0.8" />
+  </g>
+
+  <!-- Label Badge -->
+  <g transform="translate(300, 410)">
+    <rect x="-125" y="-18" width="250" height="32" rx="16" fill="#155e75" opacity="0.95" />
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#cffafe" text-anchor="middle">দই ঘর • Sugar-Free &amp; Diet Doi</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgShahi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+    <radialGradient id="shahiGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fef9c3" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#fde047" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ca8a04" stop-opacity="0.1"/>
+    </radialGradient>
+    <linearGradient id="ornatePot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a3412" />
+      <stop offset="30%" stop-color="#ea580c" />
+      <stop offset="70%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="50%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#a16207" />
+    </linearGradient>
+    <linearGradient id="shahiSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="50%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+    <filter id="shadowShahi" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#713f12" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgShahi)" />
+  <circle cx="300" cy="225" r="180" fill="url(#shahiGlow)" />
+
+  <!-- Shadow -->
+  <ellipse cx="300" cy="385" rx="145" ry="22" fill="#713f12" opacity="0.25" filter="url(#shadowShahi)" />
+
+  <g transform="translate(0, 15)">
+    <!-- Ornate Pot Body -->
+    <path d="M 175 180 C 160 240 160 320 200 355 C 245 390 355 390 400 355 C 440 320 440 240 425 180 Z" fill="url(#ornatePot)" filter="url(#shadowShahi)" />
+
+    <!-- Gold Motifs on Pot -->
+    <path d="M 210 250 Q 300 280 390 250" stroke="url(#goldRim)" stroke-width="4" fill="none" opacity="0.8"/>
+    <path d="M 220 290 Q 300 320 380 290" stroke="url(#goldRim)" stroke-width="3" fill="none" opacity="0.8"/>
+    <circle cx="300" cy="270" r="8" fill="#facc15" opacity="0.9"/>
+    <circle cx="250" cy="265" r="6" fill="#facc15" opacity="0.8"/>
+    <circle cx="350" cy="265" r="6" fill="#facc15" opacity="0.8"/>
+
+    <!-- Pot Rim -->
+    <ellipse cx="300" cy="180" rx="125" ry="26" fill="url(#goldRim)" stroke="#713f12" stroke-width="3" />
+    <ellipse cx="300" cy="178" rx="114" ry="21" fill="#451a03" />
+
+    <!-- Rich Kheer Doi Surface -->
+    <ellipse cx="300" cy="180" rx="110" ry="18" fill="url(#shahiSurface)" />
+
+    <!-- Saffron Strands & Pistachio Garnishes -->
+    <path d="M 260 175 Q 280 185 300 178 T 340 180" stroke="#ea580c" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 280 185 Q 295 170 320 182" stroke="#c2410c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Pistachio bits -->
+    <ellipse cx="270" cy="180" rx="6" ry="3" fill="#15803d" transform="rotate(25 270 180)"/>
+    <ellipse cx="325" cy="176" rx="7" ry="3.5" fill="#16a34a" transform="rotate(-30 325 176)"/>
+    <ellipse cx="300" cy="185" rx="6" ry="3" fill="#22c55e" transform="rotate(15 300 185)"/>
+    <ellipse cx="340" cy="182" rx="5" ry="2.5" fill="#15803d" transform="rotate(45 340 182)"/>
+
+    <!-- Highlights -->
+    <ellipse cx="300" cy="174" rx="60" ry="8" fill="#ffffff" opacity="0.4" />
+    <circle cx="240" cy="174" r="5" fill="#ffffff" opacity="0.7" />
+  </g>
+
+  <!-- Label Badge -->
+  <g transform="translate(300, 410)">
+    <rect x="-115" y="-18" width="230" height="32" rx="16" fill="#854d0e" opacity="0.95" />
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#fef08a" text-anchor="middle">দই ঘর • Shahi Kheer Doi</text>
+  </g>
+</svg>

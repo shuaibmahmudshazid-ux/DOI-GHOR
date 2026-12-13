@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-terracotta-900 antialiased;
+    font-family: var(--font-sans-bn), system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display), var(--font-heritage), serif;
+    font-weight: 400;
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-fade {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-fade-delay {
+  animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+/* Subtle ancient terracotta frieze divider inspired by Mahasthangarh brickwork */
+.mahasthangarh-frieze {
+  height: 6px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(127, 53, 24, 0.22) 0px,
+    rgba(127, 53, 24, 0.22) 12px,
+    transparent 12px,
+    transparent 16px
+  );
+}
+
+/* Subtle parchment warmth for heritage sections */
+.parchment-surface {
+  background-color: #f7f2e8;
+  background-image: radial-gradient(
+    rgba(127, 53, 24, 0.035) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
+
+/* Custom subtle clay scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f3ec;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8c7b2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9e4522;
+}
